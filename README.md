@@ -1,13 +1,14 @@
+
+
 # Hello, World! 👋
 
-\<div align="center">
+<div align="center">
+  <img width="100%" src="https://media1.tenor.com/m/0coAuU0hhzUAAAAd/mr-robot-print.gif" alt="Mr Robot">
 
-&#x20; \<img width="100%" src="YOUR_BANNER_URL" alt="Profile Banner">
-
-&#x20; \<h3>Technology • Programming • Innovation\</h3>
-&#x20; \<p>Exploring ideas, building solutions, and continuously evolving.\</p>
-
-\</div>
+  <h2>ABDELALI</h2>
+  <h3>Technology • Programming • Innovation</h3>
+  <p>Exploring ideas, building solutions, and continuously evolving.</p>
+</div>
 
 ---
 
@@ -25,7 +26,9 @@ I'm Abdelali, passionate about technology, programming, and understanding how th
 
 ## Technologies & Tools
 
-\<div align="center">   \<img src="[https://skillicons.dev/icons?i=python,c,git,github,vscode,linux](https://skillicons.dev/icons?i=python,c,git,github,vscode,linux)" /> \</div>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode,linux" />
+</div>
 
 ---
 
@@ -39,32 +42,20 @@ I'm Abdelali, passionate about technology, programming, and understanding how th
 
 ---
 
-## Projects
-
-Some of my work and experiments.
-
----
-
 ## GitHub Statistics
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nuikzxali-dot&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff](https://github-readme-stats.vercel.app/api?username=nuikzxali-dot\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=ffffff\&text_color=999999\&icon_color=ffffff)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nuikzxali-dot&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999](https://github-readme-stats.vercel.app/api/top-langs/?username=nuikzxali-dot\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=ffffff\&text_color=999999)" />
-
-\</div>
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nuikzxali-dot&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuikzxali-dot&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999" />
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
+  <img width="180" src="https://media1.tenor.com/m/bQCHJwgCNuMAAAAd/kitten-cat.gif" alt="Kitten Typing">
 
-&#x20; \<img width="48%" src="<iframe src="https://giphy.com/embed/dqINnqA7Vhx3XbVe8z" width="480" height="269" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/rami-malek-newbiepieyt-dqINnqA7Vhx3XbVe8z">via GIPHY</a></p>" alt="">
+  <br><br>
 
-&#x20; \<img width="48%" src="https://tenor.com/bhosd.gif" alt="">
+  <i>"Consistency creates progress."</i>
+</div>
 
-\<br>\<br>
-
-\<i>Consistency creates progress.\</i>
-
-\</div>
