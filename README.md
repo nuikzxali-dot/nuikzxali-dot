@@ -1,88 +1,70 @@
-# こんにちは 👋 | Welcome to my Profile
+# Hello, World! 👋
 
-<div align="center">
+\<div align="center">
 
-  <!-- Replace with your favorite Vinland Saga GIF -->
-  <img width="100%" height="260" src="YOUR_THORFINN_BANNER_GIF_URL" alt="Thorfinn - Vinland Saga">
+&#x20; \<img width="100%" src="YOUR_BANNER_URL" alt="Profile Banner">
 
-  <h2>Building. Learning. Improving.</h2>
+&#x20; \<h3>Technology • Programming • Innovation\</h3>
+&#x20; \<p>Exploring ideas, building solutions, and continuously evolving.\</p>
 
-  *Computer Science Student | Algeria 🇩🇿*
-
-</div>
+\</div>
 
 ---
 
-## 🧠 About Me
+## About Me
 
-Hey! I'm a Computer Science student from Algeria.
+I'm Abdelali, passionate about technology, programming, and understanding how things work.
 
-- 🎓 Studying Computer Science.
-- 💻 Interested in programming and problem-solving.
-- 🌱 Currently learning Python, C, and Algorithms.
-- 🔍 Interested in understanding how things work.
-- 🚀 Learning by building real projects.
-- 🎮 Gamer | Valorant enthusiast.
-
-> "The goal is not to be better than someone else, but to become better than yesterday."
+- 💻 Interested in software development and technology.
+- 🧠 Focused on logical thinking and problem-solving.
+- 🔍 Curious about new ideas and technical challenges.
+- 🚀 Building projects and exploring different technologies.
+- 🌱 Continuously improving my knowledge and skills.
 
 ---
 
-## ⚔️ Currently Learning
+## Technologies & Tools
 
-<div align="center">
-
-| Area | Focus |
-|:---|:---|
-| 🐍 Python | Programming fundamentals |
-| ⚙️ C | Logic and problem-solving |
-| 🧩 Algorithms | Data Structures & Algorithms |
-| 🌐 Git & GitHub | Version control |
-| 💡 Projects | Learning through practice |
-
-</div>
+\<div align="center">   \<img src="[https://skillicons.dev/icons?i=python,c,git,github,vscode,linux](https://skillicons.dev/icons?i=python,c,git,github,vscode,linux)" /> \</div>
 
 ---
 
-## 🛠️ Languages & Tools
+## Areas of Interest
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,git,github,vscode" />
-
-</div>
-
----
-
-## 🎭 Beyond Coding
-
-<div align="center">
-
-### ⚔️ VINLAND SAGA
-*Thorfinn*
-
-<img width="420" src="YOUR_THORFINN_IMAGE_URL" alt="Thorfinn">
-
-### 🃏 THE MENTALIST
-*Patrick Jane*
-
-<img width="420" src="YOUR_PATRICK_JANE_IMAGE_URL" alt="Patrick Jane">
-
-</div>
+- Software Development
+- Programming & Algorithms
+- Problem Solving
+- Artificial Intelligence
+- Technology & Innovation
 
 ---
 
-## 📊 GitHub Statistics
+## Projects
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999" />
-
-</div>
+Some of my work and experiments.
 
 ---
 
-<div align="center">
+## GitHub Statistics
 
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nuikzxali-dot&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff](https://github-readme-stats.vercel.app/api?username=nuikzxali-dot\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=ffffff\&text_color=999999\&icon_color=ffffff)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nuikzxali-dot&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999](https://github-readme-stats.vercel.app/api/top-langs/?username=nuikzxali-dot\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=ffffff\&text_color=999999)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+&#x20; \<img width="48%" src="<iframe src="https://giphy.com/embed/dqINnqA7Vhx3XbVe8z" width="480" height="269" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/rami-malek-newbiepieyt-dqINnqA7Vhx3XbVe8z">via GIPHY</a></p>" alt="">
+
+&#x20; \<img width="48%" src="https://tenor.com/bhosd.gif" alt="">
+
+\<br>\<br>
+
+\<i>Consistency creates progress.\</i>
+
+\</div>
